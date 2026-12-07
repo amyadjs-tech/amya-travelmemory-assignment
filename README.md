@@ -1,6 +1,3 @@
-# amya-travelmemory-assignment
-travelmemory-assignment
-
 # TravelMemory Application Deployment on AWS
 
 ## 1. Project Overview
